@@ -1,0 +1,17 @@
+# ビルド出力
+bin/
+obj/
+x64/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.aps
+ipch/
+
+# 実行時に生成されるファイル
+screenshot_*.png
+*.log
